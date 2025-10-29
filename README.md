@@ -1,4 +1,4 @@
-# ASSIGNMENT-APP: Scalable Notes Web Application
+Scalable Notes Web Application
 
 ### 🎩 Frontend Developer Intern Task Submission
 
