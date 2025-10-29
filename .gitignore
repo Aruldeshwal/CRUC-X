@@ -1,0 +1,48 @@
+# Dependency Directories
+**/node_modules
+# Keeps repository size small and builds clean
+
+# Environment Variables & Secrets
+.env
+.env.*
+# Never commit environment variables containing secrets like DB URIs or JWT keys!
+
+# Local Development Files
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE and Build Artifacts
+dist/
+build/
+.cache/
+.vscode/
+# Exclude local editor settings
+
+# Dependencies
+/node_modules
+
+# Build Output
+/dist
+/build
+
+# Environment Variables (Crucial!)
+.env.local
+# This is where your local API keys/config should reside
+
+# Vite-specific files
+.vite/
+
+# Dependencies
+/node_modules
+
+# Environment Variables (Crucial!)
+.env
+# This is where your MONGO_URI and JWT_SECRET reside!
+.env.local
+
+# Build/Transpilation Output
+/dist
+/build
